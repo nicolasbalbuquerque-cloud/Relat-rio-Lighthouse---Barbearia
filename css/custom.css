@@ -1,0 +1,50 @@
+/* ==========================================================================
+   ESTILOS PERSONALIZADOS DA BARBEARIA (CUSTOM OTIMIZADO)
+   ========================================================================== */
+
+html {
+    scroll-padding-top: 85px;
+}
+
+.tracking-wide {
+    letter-spacing: 2px;
+}
+
+.hero-banner {
+    background: linear-gradient(rgba(10, 10, 11, 0.75), rgba(10, 10, 11, 0.95)), 
+                url('../pasta img/hero-bg.webp') no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.sobre-secao {
+    background: linear-gradient(rgba(10, 10, 11, 0.80), rgba(10, 10, 11, 0.90)), 
+                url('../pasta img/sobre.webp') no-repeat center center;
+    background-size: cover;
+    min-height: 70vh;
+    background-attachment: fixed;
+}
+
+.bg-black-50 {
+    background-color: rgba(0, 0, 0, 0.65) !important;
+}
+
+.transition-card {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.transition-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffc107 !important;
+}
+
+.form-control:focus {
+    background-color: #1a1a1c !important;
+    border-color: #ffc107 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.15) !important;
+    color: #fff !important;
+}
+
+.max-w-md {
+    max-width: 800px;
+}
